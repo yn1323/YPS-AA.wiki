@@ -2,6 +2,7 @@
 - [デザイン](https://github.com/yn1323/YPS-AA/wiki/デザイン)
 - [機能一覧](https://github.com/yn1323/YPS-AA/wiki/機能一覧)
 - [機能一覧](https://github.com/yn1323/YPS-AA/wiki/画面遷移)
+- [必要技術](https://github.com/yn1323/YPS-AA/wiki/必要技術)
 
 # 開発
 - [開発フロー](https://github.com/yn1323/YPS-AA/wiki/開発フロー)
