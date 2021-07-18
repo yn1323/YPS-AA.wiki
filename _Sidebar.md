@@ -3,6 +3,6 @@
 - [機能一覧](https://github.com/yn1323/YPS-AA/wiki/機能一覧)
 - [機能一覧](https://github.com/yn1323/YPS-AA/wiki/画面遷移)
 
-# 開発情報
+# 開発
 - [開発環境](https://github.com/yn1323/YPS-AA/wiki/開発環境)
 - [アカウント情報](https://github.com/yn1323/YPS-AA/wiki/アカウント情報)
