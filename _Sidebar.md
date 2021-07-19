@@ -12,5 +12,5 @@
 - [コーディングルール](https://github.com/yn1323/YPS-AA/wiki/コーディングルール)
 
 # 環境
-- [アカウント情報](https://github.com/yn1323/YPS-AA/wiki/アカウント情報)
 - [開発環境](https://github.com/yn1323/YPS-AA/wiki/開発環境)
+- [アカウント情報](https://github.com/yn1323/YPS-AA/wiki/アカウント情報)
