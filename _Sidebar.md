@@ -3,7 +3,9 @@
 - [必要スキル](https://github.com/yn1323/YPS-AA/wiki/必要スキル)
 - [機能一覧](https://github.com/yn1323/YPS-AA/wiki/機能一覧)
 - [画面遷移](https://github.com/yn1323/YPS-AA/wiki/画面遷移)
-- [デザイン](https://github.com/yn1323/YPS-AA/wiki/デザイン)
+
+# デザイン
+- [デザイン作成手順](https://github.com/yn1323/YPS-AA/wiki/デザイン作成手順)
 
 # 設計
 - [コンポーネント設計](https://github.com/yn1323/YPS-AA/wiki/コンポーネント設計)
