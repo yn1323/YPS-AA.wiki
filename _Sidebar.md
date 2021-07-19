@@ -5,6 +5,7 @@
 - [画面遷移](https://github.com/yn1323/YPS-AA/wiki/画面遷移)
 
 # デザイン
+- [デザイン](https://github.com/yn1323/YPS-AA/wiki/デザイン)
 - [デザイン作成手順](https://github.com/yn1323/YPS-AA/wiki/デザイン作成手順)
 
 # 設計
