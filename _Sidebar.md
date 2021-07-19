@@ -2,7 +2,7 @@
 - [✨最初にやること✨](https://github.com/yn1323/YPS-AA/wiki/✨最初にやること✨)
 - [必要スキル](https://github.com/yn1323/YPS-AA/wiki/必要スキル)
 - [機能一覧](https://github.com/yn1323/YPS-AA/wiki/機能一覧)
-- [機能一覧](https://github.com/yn1323/YPS-AA/wiki/画面遷移)
+- [画面遷移](https://github.com/yn1323/YPS-AA/wiki/画面遷移)
 - [デザイン](https://github.com/yn1323/YPS-AA/wiki/デザイン)
 
 # 設計
