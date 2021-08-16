@@ -6,6 +6,7 @@
 
 # デザイン
 - [デザイン](https://github.com/yn1323/YPS-AA/wiki/デザイン)
+- [デザインルール](https://github.com/yn1323/YPS-AA/wiki/デザインルール)
 - [デザイン作成手順](https://github.com/yn1323/YPS-AA/wiki/デザイン作成手順)
 
 # 設計
