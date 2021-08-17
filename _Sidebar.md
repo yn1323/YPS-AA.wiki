@@ -14,6 +14,7 @@
 
 # 開発
 - [コーディングルール](https://github.com/yn1323/YPS-AA/wiki/コーディングルール)
+- [🏁始め方](https://github.com/yn1323/YPS-AA/wiki/始め方)
 - [開発フロー](https://github.com/yn1323/YPS-AA/wiki/開発フロー)
 
 # 環境
