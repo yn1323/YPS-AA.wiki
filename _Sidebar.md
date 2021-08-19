@@ -1,6 +1,6 @@
 # 全体
 - [✨最初にやること✨](https://github.com/yn1323/YPS-AA/wiki/✨最初にやること✨)
-- [必要スキル](https://github.com/yn1323/YPS-AA/wiki/使用技術)
+- [使用技術](https://github.com/yn1323/YPS-AA/wiki/使用技術)
 - [機能一覧](https://github.com/yn1323/YPS-AA/wiki/機能一覧)
 - [画面遷移](https://github.com/yn1323/YPS-AA/wiki/画面遷移)
 
